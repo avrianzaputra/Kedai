@@ -3,6 +3,7 @@ import cors from "cors";
 import authRoutes from "./routes/auth.routes";
 import menuRoutes from "./routes/menu.routes";
 const app = express();
+
 // Wajib ditaruh di atas semua route agar browser & Capacitor tidak diblokir CORS
 app.use(cors());
 app.use(express.json());
