@@ -32,7 +32,7 @@ function validasiMenu(body: Record<string, unknown>): FieldError[] {
   }
   return errors;
 }
-// GET /api/menu (Publik)
+// GET /api/menu
 router.get("/", async (_req: Request, res: Response) => {
   try {
     const data = await menuRepo().find({ order: { id: "ASC" } });
@@ -41,7 +41,7 @@ router.get("/", async (_req: Request, res: Response) => {
     res.status(500).json({ success: false, message: "Gagal mengambil data menu." });
   }
 });
-// POST /api/menu (Wajib Login JWT)
+// POST /api/menu
 router.post("/", authMiddleware, async (req: Request, res: Response) => {
   const errors = validasiMenu(req.body ?? {});
   if (errors.length > 0) {
@@ -85,7 +85,7 @@ router.put("/:id", authMiddleware, async (req: Request, res: Response) => {
     res.status(500).json({ success: false, message: "Gagal memperbarui menu." });
   }
 });
-// DELETE /api/menu/:id (Wajib Login JWT)
+// DELETE /api/menu/:id 
 router.delete("/:id", authMiddleware, async (req: Request, res: Response) => {
   const id = Number(req.params.id);
   try {
