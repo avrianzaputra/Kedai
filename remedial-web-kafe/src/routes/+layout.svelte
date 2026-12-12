@@ -7,8 +7,8 @@
 <header class="navbar">
   <div class="nav-inner">
     <a href="/" class="brand">
-      <span class="dot"></span>
-      Kafe Kampus
+      <span class="dot">KA</span>
+      Kedai Airlangga
     </a>
     <nav class="nav-links">
       <a href="/">Beranda</a>

@@ -3,7 +3,7 @@
   let { menu }: { menu: Menu } = $props();
   const tersedia = $derived(menu.stok > 0);
 </script>
-<article class="kartu-menu" class:tersedia class:habis={!tersedia}>
+<article class="kartu-menu" data-kategori={menu.kategori} class:tersedia class:habis={!tersedia}>
   <div class="atas">
     <span class="kategori">{menu.kategori}</span>
     <span class="badge">

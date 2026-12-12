@@ -30,6 +30,9 @@
     }
   }
   onMount(muat);
+
+  const totalStok = $derived(daftarMenu.reduce((jumlah, item) => jumlah + item.stok, 0));
+  const menuHabis = $derived(daftarMenu.filter((item) => item.stok === 0).length);
   function resetForm() {
     editId = null;
     nama = "";
@@ -92,6 +95,12 @@
     }
   }
 </script>
+<div class="ringkasan">
+  <div><span>Total menu</span><b>{daftarMenu.length}</b></div>
+  <div><span>Total stok</span><b>{totalStok}</b></div>
+  <div class="waspada"><span>Menu habis</span><b>{menuHabis}</b></div>
+</div>
+
 <div class="admin-grid">
   <section class="panel form-panel">
     <h2>{editId !== null ? `Edit Menu #${editId}` : "Tambah Menu"}</h2>

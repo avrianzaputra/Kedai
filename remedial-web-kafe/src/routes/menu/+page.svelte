@@ -3,7 +3,8 @@
   let { data } = $props();
   let kataKunci = $state("");
   let kategoriDipilih = $state("Semua");
-  const menuTersaring = $derived(
+  let urutan = $state("awal");
+  const hasilSaring = $derived(
     data.menu.filter((item) => {
       const cocokNama = item.nama
         .toLowerCase()
@@ -12,6 +13,12 @@
         kategoriDipilih === "Semua" || item.kategori === kategoriDipilih;
       return cocokNama && cocokKategori;
     })
+  );
+
+  const menuTersaring = $derived(
+    urutan === "awal"
+      ? hasilSaring
+      : [...hasilSaring].sort((a, b) => (urutan === "murah" ? a.harga - b.harga : b.harga - a.harga))
   );
 </script>
 <div class="page-head">
@@ -34,6 +41,11 @@
     <option value="Kopi">Kopi</option>
     <option value="Non-Kopi">Non-Kopi</option>
     <option value="Makanan">Makanan</option>
+  </select>
+  <select bind:value={urutan} aria-label="Urutkan harga">
+    <option value="awal">Urutan Menu</option>
+    <option value="murah">Harga Termurah</option>
+    <option value="mahal">Harga Termahal</option>
   </select>
 </div>
 <p class="meta">Menampilkan <strong>{menuTersaring.length}</strong> menu</p>

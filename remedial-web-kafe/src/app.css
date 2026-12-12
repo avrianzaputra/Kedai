@@ -51,3 +51,31 @@ th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #f0ece5}th{font-s
 .btn-sm{padding:5px 10px;font-size:13px;margin-left:4px}.danger{color:#b42318}
 tr.editing{background:#fff8e8}
 @media(max-width:760px){.admin-grid{grid-template-columns:1fr}.filter-bar{flex-direction:column}.filter-bar select{max-width:none}}
+
+/* Tema Kedai Airlangga: poster retro, garis tebal, bayangan keras */
+:root{--tinta:#1f2a24;--krem:#fdf3df;--bata:#c4451f;--daun:#1f6f5c;--kuning:#f4b93a}
+body{background:var(--krem) radial-gradient(#1f2a2418 1px,transparent 1px) 0 0/18px 18px;color:var(--tinta)}
+h1,h2,h3,.brand,.admin-title{font-family:"Trebuchet MS",system-ui,sans-serif;letter-spacing:-.3px}
+.navbar{background:var(--daun);border-bottom:3px solid var(--tinta);color:var(--krem)}
+.nav-inner{height:68px}.nav-links{color:var(--krem);font-weight:600}
+.dot{width:34px;height:34px;display:grid;place-items:center;border-radius:6px;background:var(--kuning);color:var(--tinta);border:2px solid var(--tinta);font-size:13px;transform:rotate(-6deg)}
+.nav-cta{background:var(--kuning);color:var(--tinta);border:2px solid var(--tinta);border-radius:6px}
+.kartu-menu,.panel,.auth-card,.admin-bar,.empty-state,.strip article,.ringkasan>div{background:#fffdf7;border:2px solid var(--tinta);border-radius:6px;box-shadow:5px 5px 0 var(--tinta)}
+button,.btn-primary,.btn-secondary,input,select{border:2px solid var(--tinta);border-radius:6px}
+button,.btn-primary,.btn-secondary{font-weight:700;box-shadow:3px 3px 0 var(--tinta)}
+button:active,.btn-primary:active{transform:translate(3px,3px);box-shadow:none}
+.btn-primary,.btn-submit{background:var(--bata);color:#fff;border-color:var(--tinta)}
+.hero{text-align:left;background:var(--kuning);border:3px solid var(--tinta);border-radius:8px;box-shadow:8px 8px 0 var(--tinta);padding:44px 36px}
+.hero h1{font-size:44px;max-width:620px;line-height:1.1}.lead{margin:0 0 24px;color:var(--tinta)}
+.hero-actions{justify-content:flex-start}.eyebrow{color:var(--tinta);font-weight:700}
+.strip,.ringkasan{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.strip article{padding:18px}.strip b{color:var(--bata);font-size:24px}.strip h3{margin:6px 0}.strip p{margin:0}
+.ringkasan{margin:0 0 20px}.ringkasan>div{padding:12px 18px;display:flex;justify-content:space-between;align-items:center}
+.ringkasan b{font-size:28px;color:var(--daun)}.ringkasan .waspada b{color:var(--bata)}
+.kartu-menu{border-top:10px solid var(--bata);transition:transform .15s}.kartu-menu:hover{transform:translate(-2px,-2px)}
+.kartu-menu[data-kategori="Non-Kopi"]{border-top-color:var(--daun)}
+.kartu-menu[data-kategori="Makanan"]{border-top-color:var(--kuning)}
+.kategori{color:var(--tinta)}.harga{font-size:18px;color:var(--bata)}
+.habis{background:repeating-linear-gradient(45deg,#efe7d6 0 10px,#f7f0e0 10px 20px)}
+th{color:var(--tinta);border-bottom:2px solid var(--tinta)}
+@media(max-width:760px){.strip,.ringkasan{grid-template-columns:1fr}.hero h1{font-size:32px}}
