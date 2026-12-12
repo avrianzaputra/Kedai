@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+body{margin:0;background:#faf8f4;color:#1d1a16;font-family:system-ui,"Segoe UI",sans-serif;font-size:15px}
+h1,h2,h3,.brand,.admin-title{font-family:Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}
+.navbar{border-bottom:1px solid #ece7df;background:#fff}
+.nav-inner,.container{max-width:1040px;margin:0 auto;padding:0 20px}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;height:60px;flex-wrap:wrap}
+.brand{font-weight:700;display:flex;gap:8px;align-items:center}
+.dot{width:10px;height:10px;border-radius:50%;background:#8b5a2b}
+.nav-links{display:flex;gap:18px;align-items:center;color:#5c554c}
+.nav-cta{background:#1d1a16;color:#fff;padding:7px 16px;border-radius:99px}
+.container{padding-top:28px;padding-bottom:40px}
+.hero{text-align:center;padding:60px 0}.hero h1{font-size:40px;margin:12px 0}
+.eyebrow{color:#8b5a2b;text-transform:uppercase;font-size:12px;letter-spacing:2px}
+.lead{max-width:560px;margin:0 auto 24px;color:#6b645b}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+button,.btn-primary,.btn-secondary{font:inherit;cursor:pointer;border:1px solid #ddd6cc;background:#fff;border-radius:8px;padding:9px 16px}
+.btn-primary,.btn-submit{background:#1d1a16;color:#fff;border-color:#1d1a16}
+.page-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.page-head h1{margin:0}.subtitle,.muted,.meta{color:#7a736a}
+.status-pill{font-size:12px;padding:6px 12px;border-radius:99px}
+.online{background:#e7f7ec;color:#1b7f3b}.offline{background:#fff4d6;color:#8a6100}
+input,select{font:inherit;width:100%;padding:9px 12px;border:1px solid #ddd6cc;border-radius:8px;background:#fff}
+.filter-bar{display:flex;gap:10px;margin-top:18px}.filter-bar select{max-width:220px}
+.grid-menu{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.kartu-menu,.panel,.auth-card,.admin-bar,.empty-state{background:#fff;border:1px solid #ece7df;border-radius:12px;padding:18px}
+.kartu-menu .atas,.kartu-menu .bawah{display:flex;justify-content:space-between;align-items:center}
+.kategori{font-size:11px;text-transform:uppercase;color:#8b5a2b;font-weight:600}
+.badge{display:flex;gap:6px;align-items:center;font-size:12px;padding:4px 10px;border-radius:99px}
+.indikator{width:7px;height:7px;border-radius:50%;background:currentColor}
+.tersedia .badge{background:#e7f7ec;color:#1b7f3b}
+.habis{background:#f6f3ef}.habis h3,.habis .harga{color:#8d867d}.habis .badge{background:#fde8e8;color:#b42318}
+.harga{font-weight:700;margin:0}.ket{font-size:12px;color:#8d867d}
+.auth-wrap{max-width:380px;margin:30px auto}
+form label{display:block;margin-bottom:12px;font-size:13px;font-weight:600}
+form label input,form label select{margin-top:5px;font-weight:400}
+.btn-submit{width:100%}
+.galat,.is-error{color:#b42318}p.galat,.pesan{background:#e7f7ec;padding:10px 12px;border-radius:8px}
+p.galat,.pesan.is-error{background:#fde8e8}
+.admin-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.admin-info{display:flex;gap:10px;align-items:center}.admin-title{font-weight:700}
+.user-pill,.count,.stok-tag{font-size:12px;background:#f1ede7;padding:4px 10px;border-radius:99px}
+.admin-grid{display:grid;grid-template-columns:320px 1fr;gap:16px;align-items:start}
+.row-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.aksi-form{display:flex;gap:8px}.aksi-form .btn-primary{flex:1}
+.panel h2{margin-top:0;font-size:19px}.panel-head{display:flex;justify-content:space-between;align-items:baseline}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #f0ece5}th{font-size:12px;text-transform:uppercase;color:#8d867d}
+.right,.aksi-kolom{text-align:right;white-space:nowrap}.nowrap{white-space:nowrap}
+.item-cat{font-size:12px;color:#8d867d}.stok-tag{background:#e7f7ec;color:#1b7f3b}.stok-tag.habis{background:#fde8e8;color:#b42318}
+.btn-sm{padding:5px 10px;font-size:13px;margin-left:4px}.danger{color:#b42318}
+tr.editing{background:#fff8e8}
+@media(max-width:760px){.admin-grid{grid-template-columns:1fr}.filter-bar{flex-direction:column}.filter-bar select{max-width:none}}
